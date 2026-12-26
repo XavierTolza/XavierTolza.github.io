@@ -265,6 +265,66 @@ nav {
     margin-top: 10px;
   }
 
+  figure {
+    margin: 1.8em 0;
+    overflow-x: auto; // wide charts scroll on small screens
+
+    img {
+      display: block;
+      width: 100%;
+
+      @include mobile {
+        width: 640px;
+        max-width: none;
+      }
+    }
+  }
+
+  figure.narrow img {
+    max-width: 460px;
+    margin: 0 auto;
+  }
+
+  figcaption {
+    margin-top: .6em;
+    color: $darkGray;
+    font-size: 15px;
+    line-height: 1.45;
+
+    @include mobile {
+      position: sticky;
+      left: 0;
+    }
+  }
+
+  .entry table {
+    display: block;
+    margin: 1.5em 0;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .entry th, .entry td {
+    padding: .5em .8em .5em 0;
+    border-bottom: 1px solid $lightGray;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .entry th {
+    font-weight: bold;
+  }
+
+  .note {
+    margin: 1.5em 0;
+    padding: .2em 1.2em;
+    border-left: 3px solid $blue;
+    background-color: $lightGray;
+    font-size: 16px;
+  }
+
   .read-more {
     text-transform: uppercase;
     font-size: 15px;
